@@ -14,7 +14,7 @@ DATA_DIR = Path(__file__).parent
 # --- Load & Clean Data (cached so filters feel instant) ---
 @st.cache_data
 def load_data():
-    orders = pd.read_csv(DATA_DIR / "orders.csv")
+    orders = pd.read_csv(DATA_DIR / "orders_small.csv.gz")
     stores = pd.read_csv(DATA_DIR / "stores.csv")
     exp = pd.read_csv(DATA_DIR / "experiment_assignment.csv")
     rider_costs = pd.read_csv(DATA_DIR / "cost_rider_by_hour.csv")
