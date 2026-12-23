@@ -9,7 +9,7 @@ import streamlit as st
 st.set_page_config(page_title="Zippto Night Owl Dashboard", layout="wide")
 st.title("Zippto Night Owl — Performance & Experiment Dashboard")
 
-DATA_DIR = Path.home() / "Desktop" / "Zippto_Round2"
+DATA_DIR = Path(__file__).parent
 
 # --- Load & Clean Data (cached so filters feel instant) ---
 @st.cache_data
